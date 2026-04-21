@@ -1,4 +1,17 @@
 {
-  "version": "1.0",
-  "message": "مرحبا من السيرفر"
+  "version": 1,
+  "force_update": false,
+  "update_message": "يجب تحديث التطبيق للاستمرار",
+  "download_url": "",
+
+  "api": {
+    "base_url": "vdfr.aculix.net"
+  },
+
+  "ads": {
+    "admob_app_id": "ca-app-pub-xxxx~xxxx",
+    "admob_banner": "ca-app-pub-xxxx/xxxx",
+    "facebook_placement": "YOUR_PLACEMENT_ID",
+    "test_mode": false
+  }
 }
